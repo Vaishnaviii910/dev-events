@@ -21,6 +21,9 @@ const EventCard = ({title,image,slug,location,date,time}:Props) => {
             event_date: date,
         });
     };
+    console.log("TITLE =", title);
+    console.log("SLUG =", slug);
+    console.log("HREF =", `/events/${slug}`);
 
     return (
         <Link href={`/events/${slug}`} id="event-card" onClick={handleClick}>
